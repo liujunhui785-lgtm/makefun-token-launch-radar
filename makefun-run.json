@@ -1,0 +1,32 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Help me enter the make.fun Token Launch Radar bounty: build a real-data radar ranking tokenless protocols by implied launch value, with board, dashboard and screenshots. Prepare the repository entry; do not pay or sign anything.",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": null
+  },
+  "instructions": {
+    "status": "gap",
+    "why": null
+  },
+  "mcp_servers": [],
+  "gaps": [
+    {
+      "kind": "system-prompt",
+      "why": "The private system prompt and standing instruction files are not exposed for upload; SESSION.md in this repository is the available session record."
+    }
+  ],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": null,
+    "provider": "Meta",
+    "model": "Muse Spark",
+    "reasoning_effort": null,
+    "notes": "Entry built with Muse on 2026-12-12 at the owner's request. SESSION.md records the session summary. No payment, wallet, or private keys involved."
+  },
+  "context": []
+}

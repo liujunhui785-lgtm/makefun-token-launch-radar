@@ -96,3 +96,9 @@ re-check official rules before any claim). There is no farming/刷量 plan.
    confirmation. No registration, wallet, or payment was done in this pass.
 
 License: MIT
+
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/liujunhui785-lgtm/makefun-token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/liujunhui785-lgtm/makefun-token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+[View this bounty on make.fun](https://make.fun/bounty/token-radar-01)
